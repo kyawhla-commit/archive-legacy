@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "year": "2022",
+    "sourceUrl": "https://2022.myanmarexam.org/",
+    "scrapedAt": "2026-04-17T16:10:41.101Z",
+    "resultCount": 7,
+    "pagesVisited": 16,
+    "maxCrawlDepth": 1,
+    "regionSlug": "chn",
+    "regionName": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ချင်းပြည်နယ်)",
+    "sourcePage": "https://2022.myanmarexam.org/chn.html"
+  },
+  "results": [
+    {
+      "name": "ဖလမ်း",
+      "url": "pdfs/chn/CHN-001.pdf",
+      "fileName": "CHN-001.pdf",
+      "serialNo": "၁",
+      "examCode": "(ခဖ)",
+      "examCenter": "ဖလမ်း",
+      "sourcePage": "https://2022.myanmarexam.org/chn.html",
+      "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ချင်းပြည်နယ်)",
+      "imageManifest": "image-manifests/chn/CHN-001.json",
+      "imagePageCount": 1
+    },
+    {
+      "name": "တွန်းဇန်",
+      "url": "pdfs/chn/CHN-002.pdf",
+      "fileName": "CHN-002.pdf",
+      "serialNo": "၂",
+      "examCode": "(ခဇ)",
+      "examCenter": "တွန်းဇန်",
+      "sourcePage": "https://2022.myanmarexam.org/chn.html",
+      "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ချင်းပြည်နယ်)",
+      "imageManifest": "image-manifests/chn/CHN-002.json",
+      "imagePageCount": 2
+    },
+    {
+      "name": "ကျီခါး(တွန်းဇန်)",
+      "url": "pdfs/chn/CHN-003.pdf",
+      "fileName": "CHN-003.pdf",
+      "serialNo": "၃",
+      "examCode": "(ခဇခ)",
+      "examCenter": "ကျီခါး(တွန်းဇန်)",
+      "sourcePage": "https://2022.myanmarexam.org/chn.html",
+      "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ချင်းပြည်နယ်)",
+      "imageManifest": "image-manifests/chn/CHN-003.json",
+      "imagePageCount": 3
+    },
+    {
+      "name": "တီးတိန်",
+      "url": "pdfs/chn/CHN-004.pdf",
+      "fileName": "CHN-004.pdf",
+      "serialNo": "၄",
+      "examCode": "(ခတ)",
+      "examCenter": "တီးတိန်",
+      "sourcePage": "https://2022.myanmarexam.org/chn.html",
+      "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ချင်းပြည်နယ်)",
+      "imageManifest": "image-manifests/chn/CHN-004.json",
+      "imagePageCount": 3
+    },
+    {
+      "name": "မတူပီ",
+      "url": "pdfs/chn/CHN-005.pdf",
+      "fileName": "CHN-005.pdf",
+      "serialNo": "၅",
+      "examCode": "(ခပ)",
+      "examCenter": "မတူပီ",
+      "sourcePage": "https://2022.myanmarexam.org/chn.html",
+      "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ချင်းပြည်နယ်)",
+      "imageManifest": "image-manifests/chn/CHN-005.json",
+      "imagePageCount": 1
+    },
+    {
+      "name": "ပလက်ဝ",
+      "url": "pdfs/chn/CHN-006.pdf",
+      "fileName": "CHN-006.pdf",
+      "serialNo": "၆",
+      "examCode": "(ခဝ)",
+      "examCenter": "ပလက်ဝ",
+      "sourcePage": "https://2022.myanmarexam.org/chn.html",
+      "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ချင်းပြည်နယ်)",
+      "imageManifest": "image-manifests/chn/CHN-006.json",
+      "imagePageCount": 11
+    },
+    {
+      "name": "ဆမီး(ပလက်ဝ)",
+      "url": "pdfs/chn/CHN-007.pdf",
+      "fileName": "CHN-007.pdf",
+      "serialNo": "၇",
+      "examCode": "(ခဝမ)",
+      "examCenter": "ဆမီး(ပလက်ဝ)",
+      "sourcePage": "https://2022.myanmarexam.org/chn.html",
+      "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ချင်းပြည်နယ်)",
+      "imageManifest": "image-manifests/chn/CHN-007.json",
+      "imagePageCount": 3
+    }
+  ]
+}

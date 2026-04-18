@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "year": "2022",
+    "sourceUrl": "https://2022.myanmarexam.org/",
+    "scrapedAt": "2026-04-17T16:10:41.101Z",
+    "resultCount": 1,
+    "pagesVisited": 16,
+    "maxCrawlDepth": 1,
+    "regionSlug": "home",
+    "regionName": "နိုင်ငံခြား",
+    "sourcePage": "https://2022.myanmarexam.org/"
+  },
+  "results": [
+    {
+      "name": "နိုင်ငံခြား",
+      "url": "pdfs/fgn/FGN-01.pdf",
+      "fileName": "FGN-01.pdf",
+      "serialNo": "၁၆။",
+      "examCode": null,
+      "examCenter": "နိုင်ငံခြား",
+      "sourcePage": "https://2022.myanmarexam.org/",
+      "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း",
+      "imageManifest": "image-manifests/home/FGN-01.json",
+      "imagePageCount": 2
+    }
+  ]
+}

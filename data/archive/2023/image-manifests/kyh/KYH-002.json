@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "version": 1,
+    "year": "2023",
+    "generatedAt": "2026-04-18T13:29:05.452Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "pdfs/kyh/KYH-002.pdf",
+    "fileName": "KYH-002.pdf",
+    "sourcePage": "https://2023.myanmarexam.org/kyh.html",
+    "sourcePageTitle": "၂၀၂၃ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကယားပြည်နယ်)",
+    "title": "​ဘောလခဲ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/kyh/KYH-002/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/kyh/KYH-002/page-002.webp"
+    }
+  ]
+}

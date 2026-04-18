@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "version": 1,
+    "year": "2022",
+    "generatedAt": "2026-04-18T13:57:26.834Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 6,
+    "pdfUrl": "pdfs/kcn/KCN-026.pdf",
+    "fileName": "KCN-026.pdf",
+    "sourcePage": "https://2022.myanmarexam.org/kcn.html",
+    "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကချင်ပြည်နယ်)",
+    "title": "ပူတာအို"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/kcn/KCN-026/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/kcn/KCN-026/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/kcn/KCN-026/page-003.webp"
+    },
+    {
+      "index": 4,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/kcn/KCN-026/page-004.webp"
+    },
+    {
+      "index": 5,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/kcn/KCN-026/page-005.webp"
+    },
+    {
+      "index": 6,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/kcn/KCN-026/page-006.webp"
+    }
+  ]
+}

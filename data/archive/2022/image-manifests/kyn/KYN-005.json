@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "version": 1,
+    "year": "2022",
+    "generatedAt": "2026-04-18T13:57:44.274Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 3,
+    "pdfUrl": "pdfs/kyn/KYN-005.pdf",
+    "fileName": "KYN-005.pdf",
+    "sourcePage": "https://2022.myanmarexam.org/kyn.html",
+    "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကရင်ပြည်နယ်)",
+    "title": "ဇာသပြင်(ဘားအံ)"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1346,
+      "height": 1741,
+      "url": "image-pages/kyn/KYN-005/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1346,
+      "height": 1741,
+      "url": "image-pages/kyn/KYN-005/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1346,
+      "height": 1741,
+      "url": "image-pages/kyn/KYN-005/page-003.webp"
+    }
+  ]
+}

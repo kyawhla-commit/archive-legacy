@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "year": "2022",
+    "sourceUrl": "https://2022.myanmarexam.org/",
+    "scrapedAt": "2026-04-17T16:10:41.101Z",
+    "resultCount": 4,
+    "pagesVisited": 16,
+    "maxCrawlDepth": 1,
+    "regionSlug": "kyh",
+    "regionName": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကယားပြည်နယ်)",
+    "sourcePage": "https://2022.myanmarexam.org/kyh.html"
+  },
+  "results": [
+    {
+      "name": "လွိုင်ကော်",
+      "url": "pdfs/kyh/KYH-001.pdf",
+      "fileName": "KYH-001.pdf",
+      "serialNo": "၁",
+      "examCode": "(ယလ)",
+      "examCenter": "လွိုင်ကော်",
+      "sourcePage": "https://2022.myanmarexam.org/kyh.html",
+      "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကယားပြည်နယ်)",
+      "imageManifest": "image-manifests/kyh/KYH-001.json",
+      "imagePageCount": 6
+    },
+    {
+      "name": "​ဘောလခဲ",
+      "url": "pdfs/kyh/KYH-002.pdf",
+      "fileName": "KYH-002.pdf",
+      "serialNo": "၂",
+      "examCode": "(ယဘ)",
+      "examCenter": "​ဘောလခဲ",
+      "sourcePage": "https://2022.myanmarexam.org/kyh.html",
+      "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကယားပြည်နယ်)",
+      "imageManifest": "image-manifests/kyh/KYH-002.json",
+      "imagePageCount": 2
+    },
+    {
+      "name": "ဖားဆောင်း",
+      "url": "pdfs/kyh/KYH-003.pdf",
+      "fileName": "KYH-003.pdf",
+      "serialNo": "၃",
+      "examCode": "(ယဆ)",
+      "examCenter": "ဖားဆောင်း",
+      "sourcePage": "https://2022.myanmarexam.org/kyh.html",
+      "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကယားပြည်နယ်)",
+      "imageManifest": "image-manifests/kyh/KYH-003.json",
+      "imagePageCount": 1
+    },
+    {
+      "name": "မယ်စဲ့",
+      "url": "pdfs/kyh/KYH-004.pdf",
+      "fileName": "KYH-004.pdf",
+      "serialNo": "၄",
+      "examCode": "(ယမ)",
+      "examCenter": "မယ်စဲ့",
+      "sourcePage": "https://2022.myanmarexam.org/kyh.html",
+      "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကယားပြည်နယ်)",
+      "imageManifest": "image-manifests/kyh/KYH-004.json",
+      "imagePageCount": 1
+    }
+  ]
+}

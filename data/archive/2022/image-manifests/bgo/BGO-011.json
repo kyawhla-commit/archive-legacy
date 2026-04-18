@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "version": 1,
+    "year": "2022",
+    "generatedAt": "2026-04-18T13:53:16.192Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 3,
+    "pdfUrl": "pdfs/bgo/BGO-011.pdf",
+    "fileName": "BGO-011.pdf",
+    "sourcePage": "https://2022.myanmarexam.org/bgo.html",
+    "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ပဲခူးတိုင်းဒေသကြီး)",
+    "title": "​တောကျွဲအင်း ​(ကျောက်တံခါး)"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1191,
+      "height": 1684,
+      "url": "image-pages/bgo/BGO-011/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1191,
+      "height": 1684,
+      "url": "image-pages/bgo/BGO-011/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1191,
+      "height": 1684,
+      "url": "image-pages/bgo/BGO-011/page-003.webp"
+    }
+  ]
+}

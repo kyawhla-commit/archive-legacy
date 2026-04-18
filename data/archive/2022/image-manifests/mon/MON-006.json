@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "version": 1,
+    "year": "2022",
+    "generatedAt": "2026-04-18T13:58:40.698Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "pdfs/mon/MON-006.pdf",
+    "fileName": "MON-006.pdf",
+    "sourcePage": "https://2022.myanmarexam.org/mon.html",
+    "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (မွန်ပြည်နယ်)",
+    "title": "​ညောင်ပင်ဆိပ်(မော်လမြိုင်)"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/mon/MON-006/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/mon/MON-006/page-002.webp"
+    }
+  ]
+}

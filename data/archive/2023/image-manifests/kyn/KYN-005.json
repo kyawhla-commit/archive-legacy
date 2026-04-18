@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "version": 1,
+    "year": "2023",
+    "generatedAt": "2026-04-18T13:29:26.896Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "pdfs/kyn/KYN-005.pdf",
+    "fileName": "KYN-005.pdf",
+    "sourcePage": "https://2023.myanmarexam.org/kyn.html",
+    "sourcePageTitle": "၂၀၂၃ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ကရင်ပြည်နယ်)",
+    "title": "လိပ်သို(သံတောင်)"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1191,
+      "height": 1684,
+      "url": "image-pages/kyn/KYN-005/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1191,
+      "height": 1684,
+      "url": "image-pages/kyn/KYN-005/page-002.webp"
+    }
+  ]
+}

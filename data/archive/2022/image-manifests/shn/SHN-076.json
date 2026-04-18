@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "version": 1,
+    "year": "2022",
+    "generatedAt": "2026-04-18T14:05:48.326Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "pdfs/shn/SHN-076.pdf",
+    "fileName": "SHN-076.pdf",
+    "sourcePage": "https://2022.myanmarexam.org/shn.html",
+    "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ရှမ်းပြည်နယ်)",
+    "title": "ကွမ်းလုံ"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1191,
+      "height": 1684,
+      "url": "image-pages/shn/SHN-076/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1191,
+      "height": 1684,
+      "url": "image-pages/shn/SHN-076/page-002.webp"
+    }
+  ]
+}

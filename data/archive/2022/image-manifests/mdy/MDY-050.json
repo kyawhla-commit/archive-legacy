@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "version": 1,
+    "year": "2022",
+    "generatedAt": "2026-04-18T13:40:29.030Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "pdfs/mdy/MDY-050.pdf",
+    "fileName": "MDY-050.pdf",
+    "sourcePage": "https://2022.myanmarexam.org/mdy.html",
+    "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (မန္တလေးတိုင်းဒေသကြီး)",
+    "title": "လက်ဝဲမြင်းနီ( နွားထိုးကြီး)"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/mdy/MDY-050/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/mdy/MDY-050/page-002.webp"
+    }
+  ]
+}

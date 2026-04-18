@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "version": 1,
+    "year": "2022",
+    "generatedAt": "2026-04-18T14:02:56.212Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 3,
+    "pdfUrl": "pdfs/rke/RKE-055.pdf",
+    "fileName": "RKE-055.pdf",
+    "sourcePage": "https://2022.myanmarexam.org/rke.html",
+    "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ရခိုင်ပြည်နယ်)",
+    "title": "ဂုံးချွိန် (ကျောက်ဖြူ)"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/rke/RKE-055/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/rke/RKE-055/page-002.webp"
+    },
+    {
+      "index": 3,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/rke/RKE-055/page-003.webp"
+    }
+  ]
+}

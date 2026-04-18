@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "version": 1,
+    "year": "2022",
+    "generatedAt": "2026-04-18T13:47:02.453Z",
+    "format": "webp",
+    "dpi": 144,
+    "quality": 80,
+    "pageCount": 2,
+    "pdfUrl": "pdfs/ayy/AYY-126.pdf",
+    "fileName": "AYY-126.pdf",
+    "sourcePage": "https://2022.myanmarexam.org/ayy.html",
+    "sourcePageTitle": "၂၀၂၂ - တက္ကသိုလ်ဝင် စာမေးပွဲအောင်စာရင်း (ဧရာဝတီတိုင်းဒေသကြီး)",
+    "title": "ကျုံကျိုက်​(ဖျာပုံ)"
+  },
+  "pages": [
+    {
+      "index": 1,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/ayy/AYY-126/page-001.webp"
+    },
+    {
+      "index": 2,
+      "width": 1331,
+      "height": 1723,
+      "url": "image-pages/ayy/AYY-126/page-002.webp"
+    }
+  ]
+}
